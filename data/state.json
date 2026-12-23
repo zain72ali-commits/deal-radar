@@ -1,37 +1,5 @@
 {
  "deals": {
-  "981983": {
-   "category_slug": "internet",
-   "deal": {
-    "category": "Internet",
-    "comments": 16,
-    "expires_at": null,
-    "flagged_expired": false,
-    "id": "981983",
-    "image": "https://files.ozbargain.com.au/n/83/981983l.jpg?h=a6248eb5",
-    "long_running": false,
-    "posted_at": "2026-11-07T05:17:24+11:00",
-    "price": {
-     "amount": 42.26,
-     "discount_pct": null,
-     "is_free": false,
-     "unit": null,
-     "was": null
-    },
-    "products": [],
-    "starts_at": null,
-    "tags": [
-     "VPN"
-    ],
-    "title": "Windscribe Pro VPN US$29 (~A$42.26) Per Year Ongoing @ Windscribe",
-    "url": "https://www.ozbargain.com.au/node/981983",
-    "votes_neg": 0,
-    "votes_pos": 30
-   },
-   "first_seen": "2026-11-27T02:52:21+00:00",
-   "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
-  },
   "982008": {
    "category_slug": "travel",
    "deal": {
@@ -134,7 +102,7 @@
    },
    "first_seen": "2026-11-11T00:41:01+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "982990": {
    "category_slug": "entertainment",
@@ -209,7 +177,7 @@
    },
    "first_seen": "2026-11-19T01:53:05+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "983960": {
    "category_slug": "mobile",
@@ -282,7 +250,7 @@
    },
    "first_seen": "2026-11-20T01:47:25+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "984446": {
    "category_slug": "internet",
@@ -316,7 +284,7 @@
    },
    "first_seen": "2026-11-21T01:32:36+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "984473": {
    "category_slug": "travel",
@@ -348,7 +316,7 @@
    },
    "first_seen": "2026-11-21T01:32:36+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "985100": {
    "category_slug": "entertainment",
@@ -381,13 +349,13 @@
    },
    "first_seen": "2026-11-24T04:48:46+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "986792": {
    "category_slug": "mobile",
    "deal": {
     "category": "Mobile",
-    "comments": 837,
+    "comments": 852,
     "expires_at": "2026-12-29T00:00:00+11:00",
     "flagged_expired": false,
     "id": "986792",
@@ -415,11 +383,11 @@
     "title": "Google Pixel 11 Pro 256GB $848.88 on Repayment Plan + $15/Month off SIM Plan for 12 Months + $500 Trade-in Credit @ Telstra",
     "url": "https://www.ozbargain.com.au/node/986792",
     "votes_neg": 1,
-    "votes_pos": 240
+    "votes_pos": 243
    },
    "first_seen": "2026-12-01T09:24:13+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "986808": {
    "category_slug": "travel",
@@ -451,7 +419,7 @@
    },
    "first_seen": "2026-12-17T01:25:57+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "986852": {
    "category_slug": "entertainment",
@@ -483,7 +451,7 @@
    },
    "first_seen": "2026-12-02T16:10:22+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "986995": {
    "category_slug": "computing",
@@ -553,7 +521,7 @@
    },
    "first_seen": "2026-12-02T16:10:22+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987058": {
    "category_slug": "entertainment",
@@ -583,11 +551,11 @@
     "title": "Free Digital Screening of NAZA Documentary @ The Guardian",
     "url": "https://www.ozbargain.com.au/node/987058",
     "votes_neg": 1,
-    "votes_pos": 755
+    "votes_pos": 757
    },
    "first_seen": "2026-12-08T06:45:59+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987068": {
    "category_slug": "entertainment",
@@ -624,7 +592,7 @@
    },
    "first_seen": "2026-12-02T16:10:22+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987197": {
    "category_slug": "internet",
@@ -659,7 +627,7 @@
    },
    "first_seen": "2026-12-03T20:33:57+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987230": {
    "category_slug": "mobile",
@@ -699,7 +667,7 @@
     "previous_low_date": "2026-10-12T07:21:32+00:00",
     "status": "matches_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987247": {
    "category_slug": "computing",
@@ -814,7 +782,7 @@
    },
    "first_seen": "2026-12-06T01:42:19+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987614": {
    "category_slug": "mobile",
@@ -848,7 +816,7 @@
    },
    "first_seen": "2026-12-07T01:53:20+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987621": {
    "category_slug": "travel",
@@ -881,13 +849,13 @@
    },
    "first_seen": "2026-12-07T01:53:20+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987653": {
    "category_slug": "mobile",
    "deal": {
     "category": "Mobile",
-    "comments": 35,
+    "comments": 36,
     "expires_at": "2027-01-18T00:00:00+11:00",
     "flagged_expired": false,
     "id": "987653",
@@ -915,7 +883,7 @@
    },
    "first_seen": "2026-12-07T01:53:20+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987673": {
    "category_slug": "travel",
@@ -947,7 +915,7 @@
    },
    "first_seen": "2026-12-07T01:53:20+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987680": {
    "category_slug": "computing",
@@ -981,6 +949,45 @@
    "first_seen": "2026-12-07T01:53:20+00:00",
    "history": null,
    "last_seen": "2026-12-20T23:36:43+00:00"
+  },
+  "987811": {
+   "category_slug": "computing",
+   "deal": {
+    "category": "Computing",
+    "comments": 43,
+    "expires_at": null,
+    "flagged_expired": false,
+    "id": "987811",
+    "image": "https://files.ozbargain.com.au/n/11/987811l.jpg?h=f97176a7",
+    "long_running": false,
+    "posted_at": "2026-12-07T18:29:55+11:00",
+    "price": {
+     "amount": 849.0,
+     "discount_pct": null,
+     "is_free": false,
+     "unit": null,
+     "was": null
+    },
+    "products": [
+     "seagate-barracuda"
+    ],
+    "starts_at": "2026-11-02T00:00:00+11:00",
+    "tags": [
+     "20TB",
+     "Computer Component",
+     "Hard Drive",
+     "SATA 3",
+     "Seagate",
+     "Seagate Barracuda"
+    ],
+    "title": "Seagate BarraCuda 20TB 3.5\" Internal Hard Drive $849 (& Redeem $125 Prezzee Gift Card) Delivered/ C&C/ in-Store @ Centre Com",
+    "url": "https://www.ozbargain.com.au/node/987811",
+    "votes_neg": 0,
+    "votes_pos": 58
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": null,
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987850": {
    "category_slug": "mobile",
@@ -1021,7 +1028,7 @@
     "previous_low_date": "2026-10-13T23:44:41+00:00",
     "status": "new_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987864": {
    "category_slug": "travel",
@@ -1053,7 +1060,7 @@
    },
    "first_seen": "2026-12-08T06:45:59+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "987877": {
    "category_slug": "mobile",
@@ -1081,88 +1088,11 @@
     "title": "[iOS] Three Routes: Running, Walking & Cycling Route Planner – Free Lifetime Pro ($0) @ Apple App Store",
     "url": "https://www.ozbargain.com.au/node/987877",
     "votes_neg": 0,
-    "votes_pos": 39
+    "votes_pos": 40
    },
    "first_seen": "2026-12-09T04:48:53+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
-  },
-  "987946": {
-   "category_slug": "electrical-electronics",
-   "deal": {
-    "category": "Electrical & Electronics",
-    "comments": 68,
-    "expires_at": "2026-12-24T00:00:00+11:00",
-    "flagged_expired": false,
-    "id": "987946",
-    "image": "https://files.ozbargain.com.au/n/46/987946l.jpg?h=06581ad9",
-    "long_running": false,
-    "posted_at": "2026-12-08T16:30:58+11:00",
-    "price": {
-     "amount": 47.5,
-     "discount_pct": null,
-     "is_free": false,
-     "unit": null,
-     "was": null
-    },
-    "products": [
-     "xiaomi-high-speed-ionic-hair-dryer",
-     "xiaomi-portable-photo-printer-1s",
-     "xiaomi-water-flosser-2"
-    ],
-    "starts_at": null,
-    "tags": [
-     "Hair Dryer",
-     "Photo Printer",
-     "Water Flosser",
-     "Xiaomi",
-     "Xiaomi High-speed Ionic Hair Dryer",
-     "Xiaomi Portable Photo Printer 1S",
-     "Xiaomi Water Flosser 2"
-    ],
-    "title": "Xiaomi High Speed Hair Dryer $47.50, Water Flosser 2 $29.75, Photo Printer 1S $64.75 + Delivery @ Xiaomi AU",
-    "url": "https://www.ozbargain.com.au/node/987946",
-    "votes_neg": 0,
-    "votes_pos": 52
-   },
-   "first_seen": "2026-12-09T04:48:53+00:00",
-   "history": null,
-   "last_seen": "2026-12-15T14:59:16+00:00"
-  },
-  "987956": {
-   "category_slug": "gaming",
-   "deal": {
-    "category": "Gaming",
-    "comments": 2,
-    "expires_at": null,
-    "flagged_expired": false,
-    "id": "987956",
-    "image": "https://files.ozbargain.com.au/n/56/987956l.jpg?h=1ca2d8b7",
-    "long_running": true,
-    "posted_at": "2026-12-08T17:53:39+11:00",
-    "price": {
-     "amount": 0.0,
-     "discount_pct": null,
-     "is_free": true,
-     "unit": null,
-     "was": null
-    },
-    "products": [],
-    "starts_at": null,
-    "tags": [
-     "Linux Game",
-     "PC Game",
-     "Steam Game",
-     "Video Game"
-    ],
-    "title": "[PC, Linux, Steam] Free - To Make a Game @ Steam",
-    "url": "https://www.ozbargain.com.au/node/987956",
-    "votes_neg": 0,
-    "votes_pos": 120
-   },
-   "first_seen": "2026-12-09T04:48:53+00:00",
-   "history": null,
-   "last_seen": "2026-12-15T14:59:16+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988035": {
    "category_slug": "gaming",
@@ -1237,7 +1167,7 @@
     "previous_low_date": "2026-10-12T07:21:32+00:00",
     "status": "above_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988119": {
    "category_slug": "travel",
@@ -1276,7 +1206,7 @@
     "previous_low_date": "2026-11-28T02:43:04+00:00",
     "status": "above_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988196": {
    "category_slug": "gaming",
@@ -1352,7 +1282,7 @@
    },
    "first_seen": "2026-12-10T08:51:12+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988232": {
    "category_slug": "gaming",
@@ -1446,7 +1376,7 @@
    },
    "first_seen": "2026-12-10T08:51:12+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988316": {
    "category_slug": "gaming",
@@ -1516,7 +1446,7 @@
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988339": {
    "category_slug": "electrical-electronics",
@@ -1581,11 +1511,11 @@
     "title": "$15 off Click & Collect Orders above $150 @ The Good Guys",
     "url": "https://www.ozbargain.com.au/node/988349",
     "votes_neg": 0,
-    "votes_pos": 63
+    "votes_pos": 64
    },
    "first_seen": "2026-12-11T10:17:04+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988393": {
    "category_slug": "internet",
@@ -1626,7 +1556,7 @@
     "previous_low_date": "2026-11-19T01:53:05+00:00",
     "status": "new_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988417": {
    "category_slug": "electrical-electronics",
@@ -1669,7 +1599,7 @@
     "previous_low_date": "2026-10-13T23:44:41+00:00",
     "status": "above_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988421": {
    "category_slug": "gaming",
@@ -1923,11 +1853,11 @@
     "title": "Lexar LNS100 1TB 2.5” SATA III SSD $149 + Delivery ($0 C&C) @ Centre Com & Scorptec",
     "url": "https://www.ozbargain.com.au/node/988620",
     "votes_neg": 0,
-    "votes_pos": 110
+    "votes_pos": 111
    },
    "first_seen": "2026-12-12T10:33:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988706": {
    "category_slug": "gaming",
@@ -2091,7 +2021,7 @@
    },
    "first_seen": "2026-12-13T08:36:41+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988748": {
    "category_slug": "gaming",
@@ -2174,7 +2104,7 @@
     "previous_low_date": "2026-10-24T22:30:20+00:00",
     "status": "new_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988758": {
    "category_slug": "gaming",
@@ -2294,7 +2224,7 @@
    },
    "first_seen": "2026-12-14T08:59:44+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988841": {
    "category_slug": "internet",
@@ -2322,11 +2252,11 @@
     "title": "30-Day Free Trial Fastmail Individual Email with Masked Email Aliases $0 Then $90/Year @ Fastmail",
     "url": "https://www.ozbargain.com.au/node/988841",
     "votes_neg": 0,
-    "votes_pos": 48
+    "votes_pos": 47
    },
    "first_seen": "2026-12-15T14:59:16+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988890": {
    "category_slug": "gaming",
@@ -2393,7 +2323,7 @@
    },
    "first_seen": "2026-12-15T14:59:16+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988950": {
    "category_slug": "gaming",
@@ -2465,7 +2395,7 @@
    },
    "first_seen": "2026-12-15T14:59:16+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "988988": {
    "category_slug": "computing",
@@ -2499,13 +2429,13 @@
    },
    "first_seen": "2026-12-15T14:59:16+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989070": {
    "category_slug": "entertainment",
    "deal": {
     "category": "Entertainment",
-    "comments": 347,
+    "comments": 348,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989070",
@@ -2528,11 +2458,11 @@
     "title": "The Voice of Hind Rajab (2025) - Free to Stream @ SBS On Demand",
     "url": "https://www.ozbargain.com.au/node/989070",
     "votes_neg": 0,
-    "votes_pos": 368
+    "votes_pos": 369
    },
    "first_seen": "2026-12-15T14:59:16+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989112": {
    "category_slug": "mobile",
@@ -2566,7 +2496,7 @@
    },
    "first_seen": "2026-12-16T09:12:58+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989128": {
    "category_slug": "gaming",
@@ -2610,7 +2540,7 @@
    "category_slug": "computing",
    "deal": {
     "category": "Computing",
-    "comments": 39,
+    "comments": 40,
     "expires_at": "2026-12-24T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989141",
@@ -2639,7 +2569,7 @@
    },
    "first_seen": "2026-12-16T09:12:58+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989198": {
    "category_slug": "electrical-electronics",
@@ -2675,13 +2605,13 @@
    },
    "first_seen": "2026-12-17T01:25:57+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989259": {
    "category_slug": "electrical-electronics",
    "deal": {
     "category": "Electrical & Electronics",
-    "comments": 69,
+    "comments": 70,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989259",
@@ -2713,7 +2643,7 @@
    },
    "first_seen": "2026-12-17T01:25:57+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989275": {
    "category_slug": "gaming",
@@ -2759,7 +2689,7 @@
    "category_slug": "mobile",
    "deal": {
     "category": "Mobile",
-    "comments": 66,
+    "comments": 67,
     "expires_at": "2026-12-31T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989300",
@@ -2794,7 +2724,7 @@
     "previous_low_date": "2026-11-11T00:41:01+00:00",
     "status": "above_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989312": {
    "category_slug": "computing",
@@ -2833,7 +2763,7 @@
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989316": {
    "category_slug": "gaming",
@@ -2880,7 +2810,7 @@
    "category_slug": "entertainment",
    "deal": {
     "category": "Entertainment",
-    "comments": 28,
+    "comments": 29,
     "expires_at": "2027-01-06T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989319",
@@ -2907,13 +2837,13 @@
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989327": {
    "category_slug": "computing",
    "deal": {
     "category": "Computing",
-    "comments": 50,
+    "comments": 51,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989327",
@@ -2941,11 +2871,11 @@
     "title": "HP OmniBook 5 14\" 2K OLED Laptop: Intel Core 5 320, 16GB RAM, 512GB SSD, Intel iGPU $899.20 Delivered @ HP eBay",
     "url": "https://www.ozbargain.com.au/node/989327",
     "votes_neg": 0,
-    "votes_pos": 135
+    "votes_pos": 136
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989330": {
    "category_slug": "gaming",
@@ -3023,13 +2953,13 @@
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989338": {
    "category_slug": "computing",
    "deal": {
     "category": "Computing",
-    "comments": 71,
+    "comments": 72,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989338",
@@ -3060,7 +2990,7 @@
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989340": {
    "category_slug": "gaming",
@@ -3141,7 +3071,7 @@
    "category_slug": "electrical-electronics",
    "deal": {
     "category": "Electrical & Electronics",
-    "comments": 71,
+    "comments": 73,
     "expires_at": "2027-01-01T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989353",
@@ -3171,11 +3101,11 @@
     "title": "LG C6 77\" 4K OLED evo Smart TV (2026, OLED77C6PSA) $3,131.46 Delivered with 10% Quiz Coupon @ LG Education Store",
     "url": "https://www.ozbargain.com.au/node/989353",
     "votes_neg": 0,
-    "votes_pos": 78
+    "votes_pos": 79
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989354": {
    "category_slug": "electrical-electronics",
@@ -3215,7 +3145,7 @@
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989383": {
    "category_slug": "travel",
@@ -3247,7 +3177,7 @@
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989386": {
    "category_slug": "electrical-electronics",
@@ -3279,13 +3209,13 @@
    },
    "first_seen": "2026-12-18T23:43:56+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989396": {
    "category_slug": "internet",
    "deal": {
     "category": "Internet",
-    "comments": 126,
+    "comments": 130,
     "expires_at": "2027-01-01T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989396",
@@ -3314,7 +3244,7 @@
    },
    "first_seen": "2026-12-17T23:39:35+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989417": {
    "category_slug": "gaming",
@@ -3489,54 +3419,6 @@
    },
    "last_seen": "2026-12-22T02:10:24+00:00"
   },
-  "989429": {
-   "category_slug": "gaming",
-   "deal": {
-    "category": "Gaming",
-    "comments": 1,
-    "expires_at": "2026-12-23T00:00:00+11:00",
-    "flagged_expired": false,
-    "id": "989429",
-    "image": "https://files.ozbargain.com.au/n/29/989429l.jpg?h=dc8eb0a6",
-    "long_running": false,
-    "posted_at": "2026-12-18T07:30:45+11:00",
-    "price": {
-     "amount": null,
-     "discount_pct": null,
-     "is_free": false,
-     "unit": null,
-     "was": null
-    },
-    "products": [
-     "borderlands",
-     "borderlands-2",
-     "borderlands-3",
-     "borderlands-4",
-     "borderlands-the-pre-sequel",
-     "tiny-tina-s-wonderlands"
-    ],
-    "starts_at": "2026-12-18T00:00:00+11:00",
-    "tags": [
-     "2K Games",
-     "Borderlands",
-     "Borderlands 2",
-     "Borderlands 3",
-     "Borderlands 4",
-     "Borderlands: The Pre-Sequel!",
-     "Gearbox Software",
-     "SHiFT Code",
-     "Tiny Tina's Wonderlands",
-     "Video Game"
-    ],
-    "title": "SHiFT Code for All Borderlands Franchise Games - 5 Golden/Skeleton Keys @ Gearbox Software",
-    "url": "https://www.ozbargain.com.au/node/989429",
-    "votes_neg": 0,
-    "votes_pos": 53
-   },
-   "first_seen": "2026-12-18T23:43:56+00:00",
-   "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
-  },
   "989437": {
    "category_slug": "gaming",
    "deal": {
@@ -3641,11 +3523,11 @@
     "title": "Boost $300 12-Month Prepaid Plan $238, Optus $350 12-Month Prepaid Plan $199 Delivered @ Auditech",
     "url": "https://www.ozbargain.com.au/node/989499",
     "votes_neg": 0,
-    "votes_pos": 76
+    "votes_pos": 77
    },
    "first_seen": "2026-12-18T23:43:56+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989505": {
    "category_slug": "travel",
@@ -3677,7 +3559,7 @@
    },
    "first_seen": "2026-12-18T23:43:56+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989514": {
    "category_slug": "gaming",
@@ -3813,17 +3695,17 @@
     "title": "[Switch] Hollow Knight $8.75, GRIS $3.49, The Messenger $5.25, Loop Hero $3.75, Immortals Fenyx Rising $5.99 @ Nintendo eShop",
     "url": "https://www.ozbargain.com.au/node/989520",
     "votes_neg": 0,
-    "votes_pos": 63
+    "votes_pos": 64
    },
    "first_seen": "2026-12-18T23:43:56+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989533": {
    "category_slug": "gaming",
    "deal": {
     "category": "Gaming",
-    "comments": 14,
+    "comments": 15,
     "expires_at": "2027-01-05T05:00:00+11:00",
     "flagged_expired": false,
     "id": "989533",
@@ -3855,7 +3737,7 @@
    },
    "first_seen": "2026-12-18T23:43:56+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989544": {
    "category_slug": "gaming",
@@ -3889,11 +3771,11 @@
     "title": "[PC, Steam] Baldur's Gate 3 $58.46 (35% off) @ Steam",
     "url": "https://www.ozbargain.com.au/node/989544",
     "votes_neg": 0,
-    "votes_pos": 37
+    "votes_pos": 38
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989548": {
    "category_slug": "travel",
@@ -3925,13 +3807,13 @@
    },
    "first_seen": "2026-12-18T23:43:56+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989563": {
    "category_slug": "gaming",
    "deal": {
     "category": "Gaming",
-    "comments": 9,
+    "comments": 13,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989563",
@@ -3957,7 +3839,7 @@
     "title": "Nintendo Switch 2 $649 [Expired: Delivered / C&C @ Target] + Delivery ($0 to Metro/ OnePass/ C&C) @ Officeworks",
     "url": "https://www.ozbargain.com.au/node/989563",
     "votes_neg": 0,
-    "votes_pos": 33
+    "votes_pos": 34
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": {
@@ -3965,7 +3847,7 @@
     "previous_low_date": "2026-12-17T23:39:35+00:00",
     "status": "matches_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989570": {
    "category_slug": "computing",
@@ -4002,7 +3884,7 @@
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989577": {
    "category_slug": "entertainment",
@@ -4036,7 +3918,7 @@
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989588": {
    "category_slug": "gaming",
@@ -4070,11 +3952,11 @@
     "title": "[PC, Steam] Mirror's Edge Catalyst $1.49 @ Steam",
     "url": "https://www.ozbargain.com.au/node/989588",
     "votes_neg": 0,
-    "votes_pos": 52
+    "votes_pos": 54
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989595": {
    "category_slug": "travel",
@@ -4103,11 +3985,11 @@
     "title": "[QLD] 25% off @ Brisbane Airport Parking",
     "url": "https://www.ozbargain.com.au/node/989595",
     "votes_neg": 0,
-    "votes_pos": 62
+    "votes_pos": 63
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989596": {
    "category_slug": "gaming",
@@ -4144,7 +4026,7 @@
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989622": {
    "category_slug": "travel",
@@ -4177,13 +4059,13 @@
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989626": {
    "category_slug": "computing",
    "deal": {
     "category": "Computing",
-    "comments": 61,
+    "comments": 64,
     "expires_at": "2027-01-01T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989626",
@@ -4215,7 +4097,7 @@
    },
    "first_seen": "2026-12-19T23:04:28+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989671": {
    "category_slug": "gaming",
@@ -4249,11 +4131,11 @@
     "title": "[PC, Steam] Ghost of Tsushima Director's Cut A$39.31 @ GameBillet",
     "url": "https://www.ozbargain.com.au/node/989671",
     "votes_neg": 0,
-    "votes_pos": 40
+    "votes_pos": 41
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989692": {
    "category_slug": "gaming",
@@ -4287,11 +4169,11 @@
     "title": "Mercenary Day Slay Ride Local Flavor Weapon Skin for Borderlands 4 @ Gearbox Software",
     "url": "https://www.ozbargain.com.au/node/989692",
     "votes_neg": 0,
-    "votes_pos": 67
+    "votes_pos": 70
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989703": {
    "category_slug": "internet",
@@ -4319,11 +4201,11 @@
     "title": "Bulknews EU Usenet Blocks 6TB €14.99 (~A$24.77), 12TB €30 (~A$49.53) @ Bulknews",
     "url": "https://www.ozbargain.com.au/node/989703",
     "votes_neg": 0,
-    "votes_pos": 45
+    "votes_pos": 47
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989711": {
    "category_slug": "gaming",
@@ -4357,7 +4239,7 @@
     "title": "[Switch] Hogwarts Legacy $8.99 (90% off) @ Nintendo eShop",
     "url": "https://www.ozbargain.com.au/node/989711",
     "votes_neg": 0,
-    "votes_pos": 48
+    "votes_pos": 49
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": {
@@ -4365,7 +4247,7 @@
     "previous_low_date": "2026-10-21T23:22:46+00:00",
     "status": "matches_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989720": {
    "category_slug": "gaming",
@@ -4397,17 +4279,17 @@
     "title": "[PC, Mac, Linux, Steam] Free - Tulpa @ Steam",
     "url": "https://www.ozbargain.com.au/node/989720",
     "votes_neg": 0,
-    "votes_pos": 97
+    "votes_pos": 103
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989729": {
    "category_slug": "gaming",
    "deal": {
     "category": "Gaming",
-    "comments": 8,
+    "comments": 9,
     "expires_at": "2027-01-01T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989729",
@@ -4434,11 +4316,11 @@
     "title": "[PC, Steam, Switch, XSX, XB1, Epic] Dave The Diver - Ichiban's Holiday Pack $1.23 @ Steam, $1.56 @ Xbox, $1.65 @ Nintendo eShop",
     "url": "https://www.ozbargain.com.au/node/989729",
     "votes_neg": 0,
-    "votes_pos": 45
+    "votes_pos": 47
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989765": {
    "category_slug": "gaming",
@@ -4472,50 +4354,17 @@
     "title": "[PC, Steam] Grand Theft Auto IV: The Complete Edition $8.98 (70% off) @ Steam",
     "url": "https://www.ozbargain.com.au/node/989765",
     "votes_neg": 0,
-    "votes_pos": 91
+    "votes_pos": 92
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
-  },
-  "989767": {
-   "category_slug": "entertainment",
-   "deal": {
-    "category": "Entertainment",
-    "comments": 23,
-    "expires_at": null,
-    "flagged_expired": false,
-    "id": "989767",
-    "image": "https://files.ozbargain.com.au/n/67/989767l.jpg?h=1ac133ef",
-    "long_running": false,
-    "posted_at": "2026-12-20T21:01:26+11:00",
-    "price": {
-     "amount": 9.99,
-     "discount_pct": null,
-     "is_free": false,
-     "unit": null,
-     "was": null
-    },
-    "products": [],
-    "starts_at": null,
-    "tags": [
-     "Movie",
-     "Video on Demand"
-    ],
-    "title": "Indiana Jones 4-Movie Collection (4K) $9.99 (to Buy) @ Apple TV",
-    "url": "https://www.ozbargain.com.au/node/989767",
-    "votes_neg": 0,
-    "votes_pos": 37
-   },
-   "first_seen": "2026-12-20T23:36:43+00:00",
-   "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989768": {
    "category_slug": "electrical-electronics",
    "deal": {
     "category": "Electrical & Electronics",
-    "comments": 126,
+    "comments": 142,
     "expires_at": "2027-01-18T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989768",
@@ -4538,17 +4387,17 @@
     "title": "Woozoo Globe Fan Circulator In-Store $29.99 @ Costco (Membership Required)",
     "url": "https://www.ozbargain.com.au/node/989768",
     "votes_neg": 0,
-    "votes_pos": 238
+    "votes_pos": 252
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989776": {
    "category_slug": "gaming",
    "deal": {
     "category": "Gaming",
-    "comments": 16,
+    "comments": 18,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989776",
@@ -4585,7 +4434,7 @@
     "previous_low_date": "2026-11-14T23:56:27+00:00",
     "status": "matches_low"
    },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989803": {
    "category_slug": "entertainment",
@@ -4617,17 +4466,17 @@
     "title": "Back to The Future Trilogy $7.99 @ Apple TV",
     "url": "https://www.ozbargain.com.au/node/989803",
     "votes_neg": 0,
-    "votes_pos": 85
+    "votes_pos": 86
    },
    "first_seen": "2026-12-20T23:36:43+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989810": {
    "category_slug": "electrical-electronics",
    "deal": {
     "category": "Electrical & Electronics",
-    "comments": 45,
+    "comments": 47,
     "expires_at": "2027-01-01T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989810",
@@ -4651,13 +4500,13 @@
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989819": {
    "category_slug": "electrical-electronics",
    "deal": {
     "category": "Electrical & Electronics",
-    "comments": 79,
+    "comments": 85,
     "expires_at": "2026-12-31T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989819",
@@ -4692,11 +4541,11 @@
     "title": "Samsung 77\" OLED S90H 4K TV (2026) $3,024.45 + Bonus 27\" FHD Monitor + $49 Delivery @ Samsung Education Store",
     "url": "https://www.ozbargain.com.au/node/989819",
     "votes_neg": 0,
-    "votes_pos": 71
+    "votes_pos": 75
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989824": {
    "category_slug": "computing",
@@ -4734,54 +4583,13 @@
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
-  },
-  "989836": {
-   "category_slug": "internet",
-   "deal": {
-    "category": "Internet",
-    "comments": 126,
-    "expires_at": "2026-12-23T00:59:00+11:00",
-    "flagged_expired": false,
-    "id": "989836",
-    "image": "https://files.ozbargain.com.au/n/36/989836l.jpg?h=cf0ae191",
-    "long_running": false,
-    "posted_at": "2026-12-21T11:52:13+11:00",
-    "price": {
-     "amount": 150.0,
-     "discount_pct": null,
-     "is_free": false,
-     "unit": null,
-     "was": null
-    },
-    "products": [
-     "starlink-mini"
-    ],
-    "starts_at": null,
-    "tags": [
-     "Satellite Broadband",
-     "Satellite Internet",
-     "Starlink",
-     "Starlink Mini"
-    ],
-    "title": "Starlink Mini Portable Satellite Internet Kit $150 Delivered / C&C @ Supercheap Auto",
-    "url": "https://www.ozbargain.com.au/node/989836",
-    "votes_neg": 0,
-    "votes_pos": 113
-   },
-   "first_seen": "2026-12-22T02:10:24+00:00",
-   "history": {
-    "previous_low": 177.0,
-    "previous_low_date": "2026-12-11T10:17:04+00:00",
-    "status": "new_low"
-   },
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989848": {
    "category_slug": "internet",
    "deal": {
     "category": "Internet",
-    "comments": 70,
+    "comments": 71,
     "expires_at": "2027-02-08T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989848",
@@ -4805,11 +4613,11 @@
     "title": "nbn FTTP or HFC 500/50Mbps $69/Month for 6 Months (New Customers, Ongoing $109/M) + 34,000 Flybuys Points after 3 Months @ Optus",
     "url": "https://www.ozbargain.com.au/node/989848",
     "votes_neg": 1,
-    "votes_pos": 55
+    "votes_pos": 56
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989862": {
    "category_slug": "gaming",
@@ -4844,17 +4652,17 @@
     "title": "[PC, Steam] Detroit: Become Human $5.99 @ Steam",
     "url": "https://www.ozbargain.com.au/node/989862",
     "votes_neg": 0,
-    "votes_pos": 67
+    "votes_pos": 73
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989873": {
    "category_slug": "travel",
    "deal": {
     "category": "Travel",
-    "comments": 42,
+    "comments": 44,
     "expires_at": "2027-01-05T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989873",
@@ -4876,17 +4684,17 @@
     "title": "Melbourne to Osaka via Shenzhen $677 Return on Shenzhen Airlines with Bags & Meals @ IWantThatFlight",
     "url": "https://www.ozbargain.com.au/node/989873",
     "votes_neg": 0,
-    "votes_pos": 74
+    "votes_pos": 78
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989890": {
    "category_slug": "gaming",
    "deal": {
     "category": "Gaming",
-    "comments": 7,
+    "comments": 10,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989890",
@@ -4910,11 +4718,11 @@
     "title": "[PC, Steam] Free - World of Football @ Steam",
     "url": "https://www.ozbargain.com.au/node/989890",
     "votes_neg": 0,
-    "votes_pos": 103
+    "votes_pos": 134
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989892": {
    "category_slug": "gaming",
@@ -4945,17 +4753,17 @@
     "title": "[Android, iOS] Free - Mystic Pillars X Kantara @ Google Play & Apple App Store",
     "url": "https://www.ozbargain.com.au/node/989892",
     "votes_neg": 0,
-    "votes_pos": 36
+    "votes_pos": 52
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989901": {
    "category_slug": "mobile",
    "deal": {
     "category": "Mobile",
-    "comments": 30,
+    "comments": 36,
     "expires_at": "2026-12-23T17:00:00+11:00",
     "flagged_expired": false,
     "id": "989901",
@@ -4981,17 +4789,17 @@
     "title": "10% off Google Play eGift Cards (1 Order Per Customer Per Day, Max $2,500 Order) @ Giftcards.com.au",
     "url": "https://www.ozbargain.com.au/node/989901",
     "votes_neg": 0,
-    "votes_pos": 79
+    "votes_pos": 89
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989917": {
    "category_slug": "electrical-electronics",
    "deal": {
     "category": "Electrical & Electronics",
-    "comments": 16,
+    "comments": 24,
     "expires_at": "2026-12-29T00:00:00+11:00",
     "flagged_expired": false,
     "id": "989917",
@@ -5015,20 +4823,20 @@
      "Motorola",
      "Motorola Moto Buds 2 Plus"
     ],
-    "title": "Motorola Moto Buds 2 Plus ANC (BOSE Tuned) Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
+    "title": "Motorola Moto Buds 2 Plus ANC Earbuds $79 Shipped (Save $80) @ Telstra (Telstra ID Required)",
     "url": "https://www.ozbargain.com.au/node/989917",
     "votes_neg": 0,
-    "votes_pos": 53
+    "votes_pos": 63
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989943": {
    "category_slug": "entertainment",
    "deal": {
     "category": "Entertainment",
-    "comments": 28,
+    "comments": 31,
     "expires_at": null,
     "flagged_expired": false,
     "id": "989943",
@@ -5055,17 +4863,17 @@
     "title": "The Godfather Trilogy $7.99 @ Apple TV",
     "url": "https://www.ozbargain.com.au/node/989943",
     "votes_neg": 0,
-    "votes_pos": 33
+    "votes_pos": 44
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989954": {
    "category_slug": "mobile",
    "deal": {
     "category": "Mobile",
-    "comments": 3,
+    "comments": 4,
     "expires_at": "2027-01-03T10:59:00+11:00",
     "flagged_expired": false,
     "id": "989954",
@@ -5088,17 +4896,17 @@
     "title": "[Android] Free: Sudoku Master Premium: Offline (Was $4.99), Word Connect & Water Sort Puzzle Premium @ Google Play",
     "url": "https://www.ozbargain.com.au/node/989954",
     "votes_neg": 0,
-    "votes_pos": 32
+    "votes_pos": 70
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
   },
   "989958": {
    "category_slug": "computing",
    "deal": {
     "category": "Computing",
-    "comments": 15,
+    "comments": 31,
     "expires_at": "2027-01-04T11:00:00+11:00",
     "flagged_expired": false,
     "id": "989958",
@@ -5114,18 +4922,280 @@
     },
     "products": [],
     "starts_at": null,
-    "tags": [],
-    "title": "Up to 2x Usage Limits for Eligible Claude Paid Plans Until 4 Jan @ Claude",
+    "tags": [
+     "Artificial Intelligence"
+    ],
+    "title": "Up to 2x Usage Limits for Eligible Claude Paid Plans Until 4 Jan 11AM @ Claude",
     "url": "https://www.ozbargain.com.au/node/989958",
     "votes_neg": 0,
-    "votes_pos": 46
+    "votes_pos": 87
    },
    "first_seen": "2026-12-22T02:10:24+00:00",
    "history": null,
-   "last_seen": "2026-12-22T02:10:24+00:00"
+   "last_seen": "2026-12-23T00:30:46+00:00"
+  },
+  "989962": {
+   "category_slug": "gaming",
+   "deal": {
+    "category": "Gaming",
+    "comments": 9,
+    "expires_at": null,
+    "flagged_expired": false,
+    "id": "989962",
+    "image": "https://files.ozbargain.com.au/n/62/989962l.jpg?h=a14f6273",
+    "long_running": false,
+    "posted_at": "2026-12-22T10:07:56+11:00",
+    "price": {
+     "amount": null,
+     "discount_pct": null,
+     "is_free": false,
+     "unit": null,
+     "was": null
+    },
+    "products": [
+     "borderlands-4"
+    ],
+    "starts_at": null,
+    "tags": [
+     "2K Games",
+     "Borderlands 4",
+     "Downloadable Content",
+     "Gearbox Software",
+     "SHiFT Code",
+     "Video Game"
+    ],
+    "title": "SHiFT Code for Borderlands 4 - \"Wave Collapse\" Weapon Skin @ Gearbox Software",
+    "url": "https://www.ozbargain.com.au/node/989962",
+    "votes_neg": 0,
+    "votes_pos": 68
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": null,
+   "last_seen": "2026-12-23T00:30:46+00:00"
+  },
+  "989993": {
+   "category_slug": "gaming",
+   "deal": {
+    "category": "Gaming",
+    "comments": 25,
+    "expires_at": null,
+    "flagged_expired": false,
+    "id": "989993",
+    "image": "https://files.ozbargain.com.au/n/93/989993l.jpg?h=8a3904ad",
+    "long_running": false,
+    "posted_at": "2026-12-22T13:04:01+11:00",
+    "price": {
+     "amount": 29.0,
+     "discount_pct": null,
+     "is_free": false,
+     "unit": null,
+     "was": null
+    },
+    "products": [
+     "minecraft"
+    ],
+    "starts_at": null,
+    "tags": [
+     "Minecraft",
+     "Physical Media (Video Game)",
+     "Switch 2 Game",
+     "Video Game",
+     "Xbox Game Studios"
+    ],
+    "title": "[Switch 2] Minecraft $29 + $8 Delivery ($0 C&C/ In-Store/ OnePass) @ Target",
+    "url": "https://www.ozbargain.com.au/node/989993",
+    "votes_neg": 0,
+    "votes_pos": 43
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": {
+    "previous_low": 0.0,
+    "previous_low_date": "2026-10-12T07:21:32+00:00",
+    "status": "above_low"
+   },
+   "last_seen": "2026-12-23T00:30:46+00:00"
+  },
+  "990014": {
+   "category_slug": "gaming",
+   "deal": {
+    "category": "Gaming",
+    "comments": 22,
+    "expires_at": null,
+    "flagged_expired": false,
+    "id": "990014",
+    "image": "https://files.ozbargain.com.au/n/14/990014l.jpg?h=f8cd7736",
+    "long_running": false,
+    "posted_at": "2026-12-22T15:48:33+11:00",
+    "price": {
+     "amount": 59.0,
+     "discount_pct": null,
+     "is_free": false,
+     "unit": null,
+     "was": null
+    },
+    "products": [
+     "splatoon-raiders"
+    ],
+    "starts_at": null,
+    "tags": [
+     "Nintendo",
+     "Physical Media (Video Game)",
+     "Splatoon Raiders",
+     "Switch 2 Game",
+     "Video Game"
+    ],
+    "title": "[Switch 2] Splatoon Raiders $59 + Delivery ($0 Metro Uber Delivery / One Pass / C&C / in Store) @ Officeworks",
+    "url": "https://www.ozbargain.com.au/node/990014",
+    "votes_neg": 0,
+    "votes_pos": 60
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": {
+    "previous_low": 69.0,
+    "previous_low_date": "2026-10-12T07:21:32+00:00",
+    "status": "new_low"
+   },
+   "last_seen": "2026-12-23T00:30:46+00:00"
+  },
+  "990034": {
+   "category_slug": "gaming",
+   "deal": {
+    "category": "Gaming",
+    "comments": 2,
+    "expires_at": null,
+    "flagged_expired": false,
+    "id": "990034",
+    "image": "https://files.ozbargain.com.au/n/34/990034l.jpg?h=d5fdf2ba",
+    "long_running": false,
+    "posted_at": "2026-12-22T17:59:04+11:00",
+    "price": {
+     "amount": 0.0,
+     "discount_pct": null,
+     "is_free": true,
+     "unit": null,
+     "was": null
+    },
+    "products": [],
+    "starts_at": null,
+    "tags": [
+     "PC Game",
+     "Steam Game",
+     "Video Game"
+    ],
+    "title": "[PC, Steam] Free - Animal Adventure: Rumble @ Steam",
+    "url": "https://www.ozbargain.com.au/node/990034",
+    "votes_neg": 0,
+    "votes_pos": 102
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": null,
+   "last_seen": "2026-12-23T00:30:46+00:00"
+  },
+  "990062": {
+   "category_slug": "travel",
+   "deal": {
+    "category": "Travel",
+    "comments": 254,
+    "expires_at": "2026-12-31T16:00:00+11:00",
+    "flagged_expired": false,
+    "id": "990062",
+    "image": "https://files.ozbargain.com.au/n/62/990062l.jpg?h=c877c471",
+    "long_running": false,
+    "posted_at": "2026-12-22T22:46:57+11:00",
+    "price": {
+     "amount": 422.0,
+     "discount_pct": null,
+     "is_free": false,
+     "unit": null,
+     "was": null
+    },
+    "products": [],
+    "starts_at": null,
+    "tags": [
+     "Passport"
+    ],
+    "title": "10-Year Adult Passport (New or Renewal) $422 - Lodge Application by 31 Dec, $439 from 2027 @ Australian Passport Office",
+    "url": "https://www.ozbargain.com.au/node/990062",
+    "votes_neg": 14,
+    "votes_pos": 92
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": null,
+   "last_seen": "2026-12-23T00:30:46+00:00"
+  },
+  "990075": {
+   "category_slug": "gaming",
+   "deal": {
+    "category": "Gaming",
+    "comments": 3,
+    "expires_at": "2026-12-24T03:00:00+11:00",
+    "flagged_expired": false,
+    "id": "990075",
+    "image": "https://files.ozbargain.com.au/n/75/990075l.jpg?h=7895bfe8",
+    "long_running": false,
+    "posted_at": "2026-12-23T02:04:16+11:00",
+    "price": {
+     "amount": 0.0,
+     "discount_pct": null,
+     "is_free": true,
+     "unit": null,
+     "was": null
+    },
+    "products": [
+     "dungeon-clawler"
+    ],
+    "starts_at": "2026-12-23T03:00:00+11:00",
+    "tags": [
+     "Dungeon Clawler",
+     "Epic Store Game",
+     "PC Game",
+     "Stray Fawn Studio",
+     "Video Game"
+    ],
+    "title": "[PC, Epic] Free - Dungeon Clawler @ Epic Games",
+    "url": "https://www.ozbargain.com.au/node/990075",
+    "votes_neg": 0,
+    "votes_pos": 107
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": null,
+   "last_seen": "2026-12-23T00:30:46+00:00"
+  },
+  "990080": {
+   "category_slug": "entertainment",
+   "deal": {
+    "category": "Entertainment",
+    "comments": 14,
+    "expires_at": "2026-12-25T00:00:00+11:00",
+    "flagged_expired": false,
+    "id": "990080",
+    "image": "https://files.ozbargain.com.au/n/80/990080l.jpg?h=ce19686f",
+    "long_running": false,
+    "posted_at": "2026-12-23T07:27:58+11:00",
+    "price": {
+     "amount": 12.5,
+     "discount_pct": null,
+     "is_free": false,
+     "unit": null,
+     "was": null
+    },
+    "products": [],
+    "starts_at": null,
+    "tags": [
+     "Gift Card",
+     "Movie Ticket"
+    ],
+    "title": "Original eVoucher $12.50 & Gold Class eVoucher $30 for Cinebuzz Members @ Event Cinemas",
+    "url": "https://www.ozbargain.com.au/node/990080",
+    "votes_neg": 0,
+    "votes_pos": 51
+   },
+   "first_seen": "2026-12-23T00:30:46+00:00",
+   "history": null,
+   "last_seen": "2026-12-23T00:30:46+00:00"
   }
  },
- "last_run": "2026-12-22T02:10:24+00:00",
+ "last_run": "2026-12-23T00:30:46+00:00",
  "price_history": {
   "007-first-light": {
    "date": "2026-11-13T01:06:26+00:00",
@@ -5737,6 +5807,12 @@
    "date": "2026-11-27T02:52:21+00:00",
    "deal_id": "985872",
    "low": 69.0,
+   "unit": null
+  },
+  "dungeon-clawler": {
+   "date": "2026-12-23T00:30:46+00:00",
+   "deal_id": "990075",
+   "low": 0.0,
    "unit": null
   },
   "duracell-coppertop": {
@@ -6994,9 +7070,9 @@
    "unit": null
   },
   "splatoon-raiders": {
-   "date": "2026-10-12T07:21:32+00:00",
-   "deal_id": "978349",
-   "low": 69.0,
+   "date": "2026-12-23T00:30:46+00:00",
+   "deal_id": "990014",
+   "low": 59.0,
    "unit": null
   },
   "spyro-reignited-trilogy": {
